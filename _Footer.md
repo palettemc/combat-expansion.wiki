@@ -1,3 +1,0 @@
----
-
-*Combat Expansion Wiki*
