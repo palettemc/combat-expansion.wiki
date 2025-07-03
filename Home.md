@@ -1,0 +1,51 @@
+# Combat Expansion
+Welcome to the Combat Expansion wiki, where you can learn about every part of the data pack!
+
+Combat Expansion is a Minecraft Dungeons-inspired data pack adding many new equipment and enchantments, as well as adding some features and changing some current ones.
+
+This wiki will let you know of everything mentioned above. It explains the function, recipe, and more.
+
+If you do not have the data pack or resource pack, you can download it from the [Modrinth page](https://modrinth.com/datapack/cmbt-exp).
+
+***WARNING:** Please note that this wiki is still a work-in-progress and not all pages are complete*
+
+---
+
+## Pages
+
+### Main Pages
+
+<a href="">
+<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_katana_hd.png" width=5%></img>
+
+Weapons
+</a>
+
+<br>
+
+<a href="">
+<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/dragon_chestplate_hd.png" width=5%></img>
+
+Armors
+</a>
+
+<br>
+
+<a href="">
+<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/enchanted_book_hd.webp" width=5%></img>
+
+Enchantments
+</a>
+
+<br>
+
+<a href="">
+<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/serpents_fang_hd.png" width=5%></img>
+
+Other Features
+</a>
+
+### Other Pages
+
+- How to Install
+- Commands
