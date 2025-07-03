@@ -15,7 +15,7 @@ If you do not have the data pack or resource pack, you can download it from the 
 
 ### Main Pages
 
-<a href="">
+<a href="https://github.com/palettemc/combat-expansion/wiki/Weapons-Category">
 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_katana_hd.png" width=5%></img>
 
 Weapons
