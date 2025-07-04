@@ -61,6 +61,8 @@ The **Frostbite** can be found in Igloo chests.
 
 Hitting any entity using the **Frostbite** deals 7 (3.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage.
 
+#### Sharpness
+
 Enchanting the weapon with the Sharpness enchantment makes the **Frostbite** deal an extra 0.7 (0.35 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage for every level due to the 10% increase for each level of the enchantment. Below is a table of the total damage for each Sharpness level.
 
 |Level I|Level II|Level III|Level IV|Level V|
