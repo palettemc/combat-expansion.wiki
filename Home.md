@@ -24,7 +24,7 @@ Weapons
 
 <br>
 
-<a href="">
+<a href="https://github.com/palettemc/combat-expansion/wiki/Armors-Category">
 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/dragon_chestplate_hd.png" width=5%></img>
 
 Armors
