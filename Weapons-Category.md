@@ -57,6 +57,6 @@ List of every other weapon:
 
 - <a href=""><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/witherheart_scepter_hd.png" width=1.5%></img> Witherheart Scepter</a>
 - <a href=""><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/reinforced_trident_hd.png" width=1.5%></img> Reinforced Trident</a>
-- <a href=""><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/withering_excalibur_hd.png" width=1.5%></img> Wither Excalibur</a>
+- <a href=""><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/withering_excalibur_hd.png" width=1.5%></img> Withering Excalibur</a>
 - <a href=""><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/warpblade_hd.png" width=1.5%></img> Warpblade</a>
 - <a href=""><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/sculk_blaster_hd.png" width=1.5%></img> Sculk Blaster</a>
