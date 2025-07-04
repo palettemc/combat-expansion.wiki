@@ -1,4 +1,4 @@
-# Enchantments
+# Armors
 
 Below is a list of every armor set in Combat Expansion.
 
