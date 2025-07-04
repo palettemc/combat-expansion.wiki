@@ -48,3 +48,10 @@ The **Snowburst Wand**'s only ability is called **Ice Scatter**. This ability de
 Upon using the ability, a snowball is thrown where the player is looking. When that snowball collides, it randomly spreads temporary ice blocks in a 5-block radius. These ice blocks melt after 1 to 10 seconds. All mobs that are damaged by the snowball's effect are inflicted with Slowness V for 4 seconds.
 
 **Ice Scatter** has a 20-second cooldown.
+
+<br>
+<br>
+
+<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/screenshots/snowburst_wand.png" width=40%></img>
+
+*The ice that has been scattered by the snowball of a **Snowburst Wand***
