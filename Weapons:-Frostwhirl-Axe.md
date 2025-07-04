@@ -60,7 +60,7 @@ The **Frostwhirl Axe** can be crafted with 1 iron axe, 4 diamonds, and 4 snow bl
 
 ### Mob Loot
 
-Powerful Strays can drop the **Frostwhirl Axe**.
+Powerful Strays can drop an enchanted **Frostwhirl Axe**.
 
 ## Usage
 
