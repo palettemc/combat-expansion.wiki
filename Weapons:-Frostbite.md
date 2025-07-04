@@ -11,6 +11,12 @@ The **Frostbite** is a variant of the iron sword that can be crafted using items
             <td colspan=5 align="center"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/frostbite_hd.png" width=25%></img></td>
         </tr>
         <tr>
+            <td rowspan=2 width=25%>Type</td>
+        </tr>
+        <tr>
+            <td rowspan=2><a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Swords">Sword</a></td>
+        </tr>
+        <tr>
             <td rowspan=2 width=25%>Attack Damage</td>
         </tr>
         <tr>
