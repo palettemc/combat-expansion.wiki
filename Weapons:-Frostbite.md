@@ -53,7 +53,7 @@ The **Frostbite** can be crafted with 1 iron sword, 4 diamonds, and 4 blue ice.
 
 ### Mob Loot
 
-Zombies and strays, when wielding the **Frostbite**, have a chance of dropping it.
+Zombies and strays, when wielding the **Frostbite**, have a chance of dropping it upon death.
 
 Powerful Strays can drop an enchanted **Frostbite**.
 
