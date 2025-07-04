@@ -53,4 +53,18 @@ The **Chillwind Bow** is used to shoot an arrow that can pierce through up to 2 
 
 The arrow shot from a **Chillwind Bow** is always tipped with both Slowness III for 10 seconds and Weakness II for 10 seconds.
 
-The shockwave produced by the arrow will deal 4 (2 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage to all mobs in a 4.5-block radius if the arrow **is** a critical arrow, and will deal 2 (1 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage to all mobs in a 2.5-block radius if the arrow is **not** a critical arrow. The arrow also constantly inflicts all mobs in a 2.5-block radius with Slowness II for 8 seconds and Weakness I for 8 seconds.
+The shockwave produced by the arrow will deal 4 (2 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage to all mobs in a 4.5-block radius if the arrow **is** a critical arrow and will only deal 2 (1 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage to all mobs in a 2.5-block radius if the arrow is **not** a critical arrow. The arrow also constantly inflicts all mobs in a 2.5-block radius with Slowness II for 8 seconds and Weakness I for 8 seconds.
+
+<br>
+<br>
+
+<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/screenshots/chillwind_bow_shockwave.png" width=40%></img>
+
+*The shockwave produced by the **Chillwind Bow***
+
+<br>
+<br>
+
+<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/screenshots/chillwind_bow_arrow.png" width=40%></img>
+
+*An arrow shot using a **Chillwind Bow** after it has hit a block*
