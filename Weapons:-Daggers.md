@@ -71,7 +71,7 @@ Enchanted iron and diamond daggers can be found in Monster Rooms (Dungeons).
 
 ### Attacking
 
-**Dagger** can be used as a weapon to easily and quickly defeat a mob.
+**Daggers** can be used as a weapon to easily and quickly defeat a mob.
 
 #### Sharpness
 
