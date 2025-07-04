@@ -7,7 +7,8 @@ This wiki will let you know of everything mentioned above. It explains the funct
 
 If you do not have the data pack or resource pack, you can download it from the [Modrinth page](https://modrinth.com/datapack/cmbt-exp).
 
-***WARNING:** Please note that this wiki is still a work-in-progress and not all pages are complete*
+> [!WARNING]
+> Please note that this wiki is still a work-in-progress and not all pages are complete
 
 ---
 
