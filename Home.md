@@ -32,7 +32,7 @@ Armors
 
 <br>
 
-<a href="">
+<a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments-Category">
 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/enchanted_book_hd.webp" width=5%></img>
 
 Enchantments
