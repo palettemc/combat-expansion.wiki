@@ -3,7 +3,7 @@
 <table>
     <thead>
         <tr>
-            <th colspan=5>Katana</th>
+            <th colspan=5>Spear</th>
         </tr>
     </thead>
     <tbody>
