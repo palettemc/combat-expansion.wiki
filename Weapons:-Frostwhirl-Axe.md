@@ -83,3 +83,10 @@ The **Frostwhirl Axe**'s ability is called the **Spin Move**. The ability deals 
 When the move is activated, the user is inflicted with Slowness V for 1 second, all mobs in a 3-block radius are inflicted with Weakness I for 10 seconds, and up to 5 mobs are launched upwards.
 
 **Spin Move** has a 10-second cooldown.
+
+<br>
+<br>
+
+<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/screenshots/frostwhirl_axe_spin_move.png" width=40%></img>
+
+*The **Spin Move** used by a player to throw 3 zombies into the air*
