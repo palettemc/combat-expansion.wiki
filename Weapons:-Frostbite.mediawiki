@@ -1,0 +1,2 @@
+The Frostbite is a variant of the iron sword that can be crafted using items found in snowy areas. It deals more damage than a regular iron sword, and it inflicts the slowness effect when used.
+
