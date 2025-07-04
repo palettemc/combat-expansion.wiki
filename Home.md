@@ -40,7 +40,7 @@ Enchantments
 
 <br>
 
-<a href="">
+<a href="https://github.com/palettemc/combat-expansion/wiki/Other-Features-Category">
 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/serpents_fang_hd.png" width=5%></img>
 
 Other Features
@@ -48,5 +48,5 @@ Other Features
 
 ### Other Pages
 
-- How to Install
-- Commands
+- [How to Install](https://github.com/palettemc/combat-expansion/wiki/Help:-How-to-Install)
+- [Commands](https://github.com/palettemc/combat-expansion/wiki/Help:-Commands)
