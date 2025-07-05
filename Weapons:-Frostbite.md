@@ -40,6 +40,12 @@ The **Frostbite** is a variant of the iron sword that can be crafted using items
         <tr>
             <td rowspan=2>Slowness</td>
         </tr>
+        <tr>
+            <td rowspan=2 width=25%>Rarity</td>
+        </tr>
+        <tr>
+            <td rowspan=1>Common</td>
+        </tr>
     </tbody>
 </table>
 
