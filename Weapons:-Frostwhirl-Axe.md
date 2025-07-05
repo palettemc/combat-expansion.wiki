@@ -47,6 +47,12 @@ The **Frostwhirl Axe** is a variant of the iron axe that can send nearby enemies
         <tr>
             <td rowspan=2>Weakness</td>
         </tr>
+        <tr>
+            <td rowspan=2 width=25%>Rarity</td>
+        </tr>
+        <tr>
+            <td rowspan=1>Common</td>
+        </tr>
     </tbody>
 </table>
 
