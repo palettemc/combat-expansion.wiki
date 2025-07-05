@@ -88,7 +88,9 @@ The **Frostwhirl Axe**'s ability is called the **Spin Move**. The ability deals 
 
 When the move is activated, the user is inflicted with Slowness V for 1 second, all mobs in a 3-block radius are inflicted with Weakness I for 10 seconds, and up to 5 mobs are launched upwards.
 
-**Spin Move** has a 10-second cooldown.
+**Spin Move** has a 10-second cooldown. This ability is not blockable with shields.
+
+
 
 <br>
 <br>
