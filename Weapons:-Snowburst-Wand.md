@@ -47,7 +47,7 @@ The **Snowburst Wand**'s only ability is called **Ice Scatter**. This ability de
 
 Upon using the ability, a snowball is thrown where the player is looking. When that snowball collides, it randomly spreads temporary ice blocks in a 5-block radius. These ice blocks melt after 1 to 10 seconds. All mobs that are damaged by the snowball's effect are inflicted with Slowness V for 4 seconds.
 
-**Ice Scatter** has a 20-second cooldown.
+**Ice Scatter** has a 20-second cooldown. This ability is also blockable with the use of shields.
 
 <br>
 <br>
