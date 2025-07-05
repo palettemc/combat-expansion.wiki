@@ -51,6 +51,6 @@ Crafting the **Weblash** requires 2 sticks, 2 cobwebs, and 1 diamond.
 
 The **Web Launch** is the **Weblash**'s only ability. The ability deals 6 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage to all mobs in a 5.5-block radius.
 
-When **Web Launch** is used, the user throws a snowball (with the wind charge item texture rather than the default snowball texture) which, upon landing, inflicts all mobs in a 4-block radius with Slowness VI for 6 seconds and randomly spreads block entities using the cobweb block texture in a 3-block radius from the impact point.
+When **Web Launch** is used, the user throws a snowball (with the wind charge item texture rather than the default snowball texture) which, upon landing, inflicts all mobs in a 4-block radius with Slowness VI for 6 seconds and randomly spreads block entities using the cobweb block texture in a 3-block radius from the impact point. The block entities only replace air blocks and will despawn after 4 to 6 seconds.
 
 **Web Launch** has a 15-second cooldown. This ability cannot be blocked with a shield.
