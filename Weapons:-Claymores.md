@@ -40,6 +40,12 @@
         <tr>
             <td rowspan=1>Golden: 100<br>Stone: 300<br>Iron: 750<br>Diamond: 2250<br>Netherite: 3000</td>
         </tr>
+        <tr>
+            <td rowspan=2 width=25%>Rarity</td>
+        </tr>
+        <tr>
+            <td rowspan=1>Common</td>
+        </tr>
     </tbody>
 </table>
 
