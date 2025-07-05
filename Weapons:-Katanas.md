@@ -52,6 +52,12 @@
         <tr>
             <td rowspan=1>Wooden: 59<br>Golden: 32<br>Stone: 131<br>Iron: 250<br>Diamond: 1561<br>Netherite: 2031</td>
         </tr>
+        <tr>
+            <td rowspan=2 width=25%>Rarity</td>
+        </tr>
+        <tr>
+            <td rowspan=1>Common</td>
+        </tr>
     </tbody>
 </table>
 
