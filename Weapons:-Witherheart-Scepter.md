@@ -75,6 +75,8 @@ The only method of obtaining the **Witherheart Scepter** is by crafting. This we
 
 Damaging mobs with the **Witherheart Scepter** deals 9 (4.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage.
 
+#### Sharpness
+
 Enchanting the weapon with the Sharpness enchantment makes the **Witherheart Scepter** deal an extra 0.9 (0.45 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage for every level due to the 10% increase for each level of the enchantment. Below is a table of the total damage for each Sharpness level.
 
 |Level I|Level II|Level III|Level IV|Level V|
