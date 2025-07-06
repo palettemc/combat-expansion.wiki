@@ -29,3 +29,16 @@ List of curses:
 <br>
 
 To view the list of vanilla enchantments which have been modified, view the [Modified Enchantments](https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Modified-Enchantments) page.
+
+### Built-in Enchantments
+
+Some items have a built-in enchantment, which is always a curse enchantment. The only purpose of these enchantments is to give proper functionality to the items since the capabilities of data packs are limited, and workarounds are needed in order to achieve certain functions.
+
+These enchantments are not meant to be obtainable and cannot be obtained except with either Creative mode or the use of commands. If any built-in enchantments are found in loot or as a mob enchantment, please report this as a bug on the [Issues page](https://github.com/palettemc/combat-expansion/issues).
+
+The following list includes every item with a built-in enchantment:
+
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Aqua-Bow"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/aqua_bow_hd.png" width=1.5%></img> Aqua Bow</a> - *Mariner's Curse*
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Gushbreaker"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/gushbreaker_hd.png" width=1.5%></img> Gushbreaker</a> - *Geyser's Curse*
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Blazefury"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/blazefury_hd.png" width=1.5%></img> Blazefury</a> - *Wildfire's Curse*
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Sculk-Blaster"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/sculk_blaster_hd.png" width=1.5%></img> Sculk Blaster</a> - *Warden's Curse*
