@@ -1,2 +1,31 @@
-> [!WARNING]
-> This page is incomplete.
+**Thunderbolt** is an enchantment that gives crossbow arrows the chance to strike lightning. Unlike Channeling, this enchantment works even during non-thunderstorm conditions.
+
+<table>
+    <thead>
+        <tr>
+            <th colspan=5>Combo</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan=2 width=25%>Maximum Level</td>
+        </tr>
+        <tr>
+            <td rowspan=2>I</td>
+        </tr>
+        <tr>
+            <td rowspan=2 width=25%>Applies to</td>
+        </tr>
+        <tr>
+            <td rowspan=2>Crossbows</td>
+        </tr>
+    </tbody>
+</table>
+
+## Obtaining
+
+The **Thunderbolt** enchantment can be found in Ocean Ruin chests.
+
+## Usage
+
+When a crossbow with **Thunderbolt** shoots its arrows, each individual arrow has a 60% chance of striking lightning when hitting a mob.
