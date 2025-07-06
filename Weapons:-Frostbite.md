@@ -26,7 +26,7 @@ The **Frostbite** is a variant of the iron sword that can be crafted using items
             <td rowspan=2 width=25%>Attack Speed</td>
         </tr>
         <tr>
-            <td rowspan=2>1.2 (~0.83 seconds)</td>
+            <td rowspan=2>1.2 (~0.8 seconds)</td>
         </tr>
         <tr>
             <td rowspan=2 width=25%>Durability</td>
