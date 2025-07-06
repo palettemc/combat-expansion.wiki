@@ -69,6 +69,6 @@ Enchanting the weapon with the Sharpness enchantment makes the **Warpblade** dea
 
 Whenever an entity is damaged with the **Warpblade**, its information is stored inside the sword as a target. This allows the user to use the **Target Warp** ability to teleport to that entity.
 
-If the stored target has not been hit by the user for 15 seconds, then the target is cleared and the user can no longer teleport to that entity.
+If the target has not been hit by the user for 15 seconds, then the target is cleared and the user can no longer teleport to that entity.
 
 **Target Warp** has a 60-second cooldown.
