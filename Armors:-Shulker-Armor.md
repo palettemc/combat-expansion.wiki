@@ -41,7 +41,7 @@
 
 ### Crafting
 
-Crafting any of the **Dragon Armor** pieces requires 1 nether star, 3 netherite ingots, 4 shulker shells, and 1 of any netherite armor piece.
+Crafting any of the **Shulker Armor** pieces requires 1 nether star, 3 netherite ingots, 4 shulker shells, and 1 of any netherite armor piece.
 
 <img width=25% src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/recipes/shulker_armor_pieces_recipe.gif"></img>
 
