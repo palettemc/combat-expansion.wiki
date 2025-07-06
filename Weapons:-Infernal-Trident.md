@@ -96,3 +96,5 @@ Using the **Infernal Trident**'s **Flame Lash** ability will shoot 3 magma block
 Since the magma blocks are actually falling blocks, they are considered entities and do have a smaller gravity value compared to the default, meaning they can also be thrown upwards.
 
 After 1 second of the **Flame Lash** ability being used, the magma blocks will explode and destroy themselves. The explosion power is 1.5, which is much smaller compared to the default explosion power of 4. This makes the magma blocks not destroy too many blocks, but still do good damage.
+
+**Flame Lash** has a 15-second cooldown. This ability cannot be blocked.
