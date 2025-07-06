@@ -89,7 +89,9 @@ When the **Reinforced Trident** is held in a player's hand, it slowly charges up
 
 ### Guardian Laser
 
-When using the **Reinforced Trident**, it shoots out a laser that can travel outwards by about 8 blocks. If the laser reaches an entity, it will deal 5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage. This laser can pierce through entities.
+When using the **Reinforced Trident**, it constantly shoots out a straight laser that can travel outwards by about 8 blocks. If the laser reaches an entity, it will deal 5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage. This laser can pierce through entities. As the ability is being used, the trident loses 6 energy.
+
+Since the laser lasts until the trident's energy runs out, damage is dealt every tick, but is only registered every 0.5 seconds due to damage immunity.
 
 This laser also inflicts its targets with Mining Fatigue IV for 12 seconds, and Slowness II for 1 second to keep the target in place.
 
