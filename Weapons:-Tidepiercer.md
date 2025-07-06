@@ -97,4 +97,4 @@ Enchanting the weapon with the Sharpness enchantment makes the **Tidepiercer** d
 
 When the arrow is shot, it will deal 7 (3.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage to all entities in a 3-block radius. The arrow will be destroyed after a few blocks have been travelled.
 
-**Puncture** has a 20-second cooldown.
+**Puncture** has a 20-second cooldown. This ability is blockable with a shield.
