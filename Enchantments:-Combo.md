@@ -1,4 +1,4 @@
-**Combo** is an enchantment that slowly increases the user's damage after every hit. It can be applied on swords and axes.
+**Combo** is a treasure enchantment that slowly increases the user's damage after every hit. It can be applied on swords and axes.
 
 <table>
     <thead>
