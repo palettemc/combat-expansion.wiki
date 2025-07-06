@@ -26,7 +26,7 @@ The **Toxicflare Bow** is a poisonous bow where the shot arrows have a chance of
             <td rowspan=2 width=25%>Effects</td>
         </tr>
         <tr>
-            <td rowspan=2>Poisonous</td>
+            <td rowspan=2>Poison</td>
         </tr>
         <tr>
             <td rowspan=2 width=25%>Rarity</td>
