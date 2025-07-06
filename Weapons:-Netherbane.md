@@ -62,7 +62,7 @@ The **Netherbane** is a deadly soul-absorbing scythe that can release souls in a
             <td rowspan=2 width=25%>Rarity</td>
         </tr>
         <tr>
-            <td rowspan=1>Common</td>
+            <td rowspan=1>Uncommon</td>
         </tr>
     </tbody>
 </table>
