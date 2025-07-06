@@ -66,7 +66,8 @@ Upon using the ability, a snowball is thrown where the player is looking. When t
 
 The **Ice Scatter** ability uses a special method to spread the ice blocks.
 
-When the snowball first lands, invisible armor stands are spawned. These armor stands will each check for the following in order:
+When the snowball first lands, an invisible armor stand is spawned for every block in the area of effect of the **Snowburst Wand**'s snowball. These armor stands will each check for the following in order:
+
 - If the armor stand is inside a block, it will move up vertically by one block (This check happens 4 times, allowing the armor stand to scale upwards by 4 blocks in total)
 - If the armor stand is still inside a block, it will be removed
 - If the armor stand is not inside a block, it has a 50% chance of placing an ice block and, if the first chance succeeds, will have a 33% chance of placing a second ice block above the first one
