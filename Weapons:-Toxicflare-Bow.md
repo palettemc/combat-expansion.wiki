@@ -8,7 +8,7 @@ The **Toxicflare Bow** is a poisonous bow where the shot arrows have a chance of
     </thead>
     <tbody>
         <tr>
-            <td colspan=5 align="center"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/chillwind_hd.png" width=25%></img></td>
+            <td colspan=5 align="center"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/toxicflare_bow_hd.png" width=25%></img></td>
         </tr>
         <tr>
             <td rowspan=2 width=25%>Type</td>
