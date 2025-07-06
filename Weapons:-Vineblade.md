@@ -94,4 +94,4 @@ The **Vineblade** inflicts Poison II for 5 seconds on damaged mobs.
 
 The **Thorn Bloom** is the **Vineblade**'s only ability. It initially deals 5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage to all mobs in a 4 block radius. Additionally, those mobs are inflicted with Poison I for 7 seconds. The poison from this deals 5.6 (2.8 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage over time.
 
-**Thorn Bloom** has a 20-second cooldown. This ability cannot be blocked with shields.
+**Thorn Bloom** has a 20-second cooldown. This ability can be blocked with shields.
