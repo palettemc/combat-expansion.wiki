@@ -3,12 +3,12 @@ The **Verdant Spear** is a variant of the spear that "infects" the target with v
 <table>
     <thead>
         <tr>
-            <th colspan=5>Verdant SPear</th>
+            <th colspan=5>Verdant Spear</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td colspan=5 align="center"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/verdant_spear_hd.gif" width=25%></img></td>
+            <td colspan=5 align="center"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/verdant_spear_hd.png" width=25%></img></td>
         </tr>
         <tr>
             <td rowspan=2 width=25%>Type</td>
