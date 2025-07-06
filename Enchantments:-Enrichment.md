@@ -3,7 +3,7 @@
 <table>
     <thead>
         <tr>
-            <th colspan=5>Combo</th>
+            <th colspan=5>Enrichment</th>
         </tr>
     </thead>
     <tbody>
