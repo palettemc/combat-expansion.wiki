@@ -41,9 +41,13 @@ The **Mystery Bow** is a dangerous bow that has a chance of shooting an arrow wi
 
 ### Crafting
 
-Crafting is the only way of getting the **Mystery Bow**. It requires a bow, 4 blaze powder,1 spider eye, 1 fermented spider eye, 1 sugar, and 1 glistering melon slice.
+Crafting the **Mystery Bow** requires a bow, 4 blaze powder,1 spider eye, 1 fermented spider eye, 1 sugar, and 1 glistering melon slice.
 
 <img width=25% src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/recipes/mystery_bow_recipe.png"></img>
+
+### Mob Loot
+
+Powerful Bogged can drop an enchanted **Mystery Bow**.
 
 ## Usage
 
