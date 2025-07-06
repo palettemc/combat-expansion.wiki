@@ -76,6 +76,10 @@ The **Dragon Leggings** reduce all fall damage by 80%.
 
 The **Dragon Boots** grant extra jump height and increase the safe fall distance by 1.4 blocks.
 
+## Resistance
+
+When wearing 1 or 2 pieces of **Dragon Armor**, the user is granted Resistance I permanently. When 3 or 4 pieces are worn, then the user is granted Resistance II permanently. This allows for an extra 40% of damage reduction to resist against stronger attacks.
+
 ## Full Set Effect
 
-When wearing the full set of **Dragon Armor**, the user is given permanent knockback immunity against all damage sources. This means that explosions, player attacks, and everything else will not deal knockback towards the user.
+When wearing the full set of **Dragon Armor**, the user is given permanent knockback immunity against all damage sources. This means that explosions, player attacks, and everything else will not deal knockback to the user.
