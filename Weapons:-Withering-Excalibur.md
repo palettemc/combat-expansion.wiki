@@ -83,6 +83,10 @@ Enchanting the weapon with the Sharpness enchantment makes the **Withering Excal
 |-|-|-|-|-|
 |21.45 (~10.73 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|23.4 (11.7 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|25.35 (~12.68 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|27.3 (13.65 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|29.25 (~14.63 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|
 
+#### Post-Effect
+
+The **Withering Excalibur** inflicts any damaged target with Wither II for 8 seconds.
+
 ### Decaying Pulse
 
 Using the **Decaying Pulse** deals 20 (10 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage to all mobs in an 8-block radius. Those same mobs are inflicted with Withering III for 10 seconds, Weakness I for 20 seconds, and Slowness II for 3 seconds.
