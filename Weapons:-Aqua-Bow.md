@@ -49,7 +49,7 @@ The **Aqua Bow** is an ocean-themed bow that deals extra damage to those in cont
 
 The **Aqua Bow** is crafted with a bow, 4 dried kelp blocks, 2 sea pickles, and 2 diamonds.
 
-<img width=25% src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/recipes/chillwind_bow_recipe.png"></img>
+<img width=25% src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/recipes/aqua_bow_recipe.png"></img>
 
 ### Mob Loot
 
