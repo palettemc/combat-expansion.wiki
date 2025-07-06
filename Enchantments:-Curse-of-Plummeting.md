@@ -34,4 +34,4 @@ The **Curse of Plummeting** can be obtained through villager trades.
 
 ## Usage
 
-For every level of **Curse of Plummeting** the user takes an extra 50% of fall damage. This makes the maximum fall damage increase possible be +200%.
+For every level of **Curse of Plummeting**, the user takes an extra 50% of fall damage. This makes the maximum fall damage increase possible be +200%.
