@@ -88,7 +88,7 @@ Enchanting the weapon with the Sharpness enchantment makes the **Vineblade** dea
 
 #### Post-Effect
 
-The **Vineblade** inflicts damaged mobs with Poison II for 5 seconds.
+The **Vineblade** inflicts Poison II for 5 seconds on damaged mobs.
 
 ### Thorn Bloom
 
