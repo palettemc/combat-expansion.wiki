@@ -85,7 +85,7 @@ Enchanting the weapon with the Sharpness enchantment makes the **Reinforced Trid
 
 ### Charging Up
 
-When the **Reinforced Trident** is held in a player's hand, it slowly charges up to 1000 energy. This energy can only be used to the **Guardian Laser** ability.
+When the **Reinforced Trident** is held in a player's hand, it slowly charges up to 1000 energy. This energy can only be used for the **Guardian Laser** ability.
 
 ### Guardian Laser
 
