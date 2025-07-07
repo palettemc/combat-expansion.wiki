@@ -59,7 +59,7 @@ Crafting the **Doomcleaver** needs 1 netherite axe, 1 netherite ingot, 2 gold bl
 
 ### Mob Loot
 
-Powerful Piglins, Piglin Brutes, Zombified Piglins, and Wither Skeletons can all drop an enchanted **Doomcleaver**.
+[Powerful Piglins](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons), [Piglin Brutes](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons), [Zombified Piglins](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons), and [Wither Skeletons](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons) can all drop an enchanted **Doomcleaver**.
 
 ## Usage
 
