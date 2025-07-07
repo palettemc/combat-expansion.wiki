@@ -53,7 +53,7 @@ The **Aqua Bow** is crafted with a bow, 4 dried kelp blocks, 2 sea pickles, and 
 
 ### Mob Loot
 
-Powerful Drowned can drop an enchanted **Aqua Bow**.
+[Powerful Drowned](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#ocean-weapons) can drop an enchanted **Aqua Bow**.
 
 ### Generated Loot
 
