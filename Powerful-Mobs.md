@@ -188,5 +188,57 @@ Level 3 Powerful Mobs can get any one of the following status effects permanentl
 
 |Effect|Level|Chance|
 |-|-|-|
-|Resistance|1|20% chance|
-|Resistance|1|20% chance|
+|Resistance|I|20% chance|
+|Strength|I|20% chance|
+|Fire Resistance|N/A|20% chance|
+
+---
+
+### Level 4
+
+#### Equipment
+
+Below is a table of every level 4 Powerful Mob and what armor they wear.
+
+|Mob|Armor|
+|-|-|
+|Zombie, Husk, Drowned, Skeleton, Stray, Bogged|Diamond helmet<br>Diamond chestplate<br>Diamond leggings<br>Diamond boots|
+|Piglin, Piglin Brute, Zombified Piglin, Wither Skeleton|Iron helmet (60% chance of being netherite instead)<br>Iron chestplate (90% chance of being netherite instead)<br>Iron leggings (30% chance of being netherite instead)<br>Iron boots (20% chance of being netherite instead)|
+
+All armor pieces will always be enchanted.
+
+Below is a table of every level 4 Powerful Mob and what weapons they hold.
+
+|Mob|Weapon|
+|-|-|
+|Zombie, Husk, Drowned|Diamond sword|
+|Skeleton, Stray, Bogged|Bow|
+|Piglin, Zombified Piglin|Golden axe|
+|Piglin Brute|[Golden battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|
+|Wither Skeleton|Stone sword|
+|Vindicator|[Iron battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|
+
+Level 4 Powerful Evokers will carry 2 totems of undying.
+
+The Powerful Mob's weapon has an 80% chance of being enchanted.
+
+#### Attributes
+
+Below is a table of every level 4 Powerful Mob and what their attributes are.
+
+|Mob|Attributes|
+|-|-|
+|Zombie, Husk, Drowned, Skeleton, Stray, Bogged, Piglin, Zombified Piglin, Wither Skeleton|Health: 50 (25 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.37<br>Base Damage: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 60%|
+|Piglin Brute|Health: 70 (35 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.37<br>Base Damage: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 60%<br>Armor: 5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+|Evoker|Health: 70 (35 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.37<br>Base Damage: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 60%<br>Armor: 15 (7.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 2 (1 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+|Vindicator|Health: 50 (25 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.37<br>Base Damage: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 60%<br>Armor: 15 (7.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 2 (1 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+
+#### Effects
+
+Level 4 Powerful Mobs can get any one of the following status effects permanently:
+
+|Effect|Level|Chance|
+|-|-|-|
+|Resistance|I|20% chance|
+|Strength|I|20% chance|
+|Fire Resistance|N/A|20% chance|
