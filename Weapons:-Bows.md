@@ -1,2 +1,7 @@
-> [!WARNING]
-> This page is incomplete.
+All "bows" in Combat Expansion are considered to be any custom weapon that uses a bow as its base item. Below is a list of all of these weapons.
+
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Chillwind-Bow"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/chillwind_hd.png" width=1.5%></img> Chillwind Bow</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Toxicflare-Bow"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/toxicflare_bow_hd.png" width=1.5%></img> Toxicflare Bow</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Mystery-Bow"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/mystery_bow_hd.png" width=1.5%></img> Mystery Bow</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Aqua-Bow"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/aqua_bow_hd.png" width=1.5%></img> Aqua Bow</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Blazefury"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/blazefury_hd.png" width=1.5%></img> Blazefury</a>
