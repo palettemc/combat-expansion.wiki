@@ -1,2 +1,20 @@
-> [!WARNING]
-> This page is incomplete.
+All "swords" in Combat Expansion are considered to be any custom weapon that uses a sword as its base weapon. Below is a list of all of these weapons.
+
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Katanas"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_katana_hd.png" width=1.5%></img> Katanas</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Daggers"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_dagger_hd.png" width=1.5%></img> Daggers</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Spears"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_spear_hd.png" width=1.5%></img> Spears</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Claymores"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_claymore_hd.png" width=1.5%></img> Claymores</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Frostbite"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/frostbite_hd.png" width=1.5%></img> Frostbite</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Venomous-Glaive"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/venomous_glaive_hd.png" width=1.5%></img> Venomous Glaive</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Sandwhirl-Sickle"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/sandwhirl_sickle_hd.png" width=1.5%></img> Sandwhirl Sickle</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Vineblade"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/vineblade_hd.png" width=1.5%></img> Vineblade</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Bogbane"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/bogbane_hd.png" width=1.5%></img> Bogbane</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Verdant-Spear"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/verdant_spear_hd.png" width=1.5%></img> Verdant Spear</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Cutlass"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/cutlass_hd.png" width=1.5%></img> Cutlass</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Tidepiercer"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/tidepiercer_hd.png" width=1.5%></img> Tidepiercer</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Netherbane"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/netherbane_hd.png" width=1.5%></img> Netherbane</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Infernal-Trident"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/infernal_trident_hd.png" width=1.5%></img> Infernal Trident</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Witherheart-Scepter"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/witherheart_scepter_hd.png" width=1.5%></img> Witherheart Scepter</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Reinforced-Trident"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/reinforced_trident_hd.png" width=1.5%></img> Reinforced Trident</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Withering-Excalibur"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/withering_excalibur_hd.png" width=1.5%></img> Withering Excalibur</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Warpblade"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/warpblade_hd.png" width=1.5%></img> Warpblade</a>
