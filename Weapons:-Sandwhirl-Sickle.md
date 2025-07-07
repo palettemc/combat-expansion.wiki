@@ -71,7 +71,7 @@ The **Sandwhirl Sickle** can be crafted with 1 iron sword, 2 diamonds, 2 copper 
 
 ### Mob Loot
 
-Powerful Husks can drop an enchanted **Sandwhirl Sickle**.
+[Powerful Husks](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#desert-weapons) can drop an enchanted **Sandwhirl Sickle**.
 
 ### Generated Loot
 
