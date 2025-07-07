@@ -71,7 +71,7 @@ To craft the **Venomous Glaive**, 2 sticks, 1 iron block, 2 gold ingots, and 2 f
 
 ### Mob Loot
 
-Powerful Husks can drop an enchanted **Venomous Glaive**.
+[Powerful Husks](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#desert-weapons) can drop an enchanted **Venomous Glaive**.
 
 ### Generated Loot
 
