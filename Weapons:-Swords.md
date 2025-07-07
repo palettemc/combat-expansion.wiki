@@ -1,4 +1,4 @@
-All "swords" in Combat Expansion are considered to be any custom weapon that uses a sword as its base weapon. Below is a list of all of these weapons.
+All "swords" in Combat Expansion are considered to be any custom weapon that uses a sword as its base item. Below is a list of all of these weapons.
 
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Katanas"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_katana_hd.png" width=1.5%></img> Katanas</a>
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Daggers"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_dagger_hd.png" width=1.5%></img> Daggers</a>
