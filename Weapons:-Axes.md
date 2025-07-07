@@ -1,2 +1,6 @@
-> [!WARNING]
-> This page is incomplete.
+All "axes" in Combat Expansion are considered to be any custom weapon that uses an axe as its base item. Below is a list of all of these weapons.
+
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_battleaxe_hd.png" width=1.5%></img> Battleaxes</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Frostwhirl-Axe"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/frostwhirl_axe_hd.png" width=1.5%></img> Frostwhirl Axe</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Rotwood-Axe"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/rotwood_axe_hd.png" width=1.5%></img> Rotwood Axe</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Doomcleaver"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/doomcleaver_hd.png" width=1.5%></img> Doomcleaver</a>
