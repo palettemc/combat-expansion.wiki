@@ -65,7 +65,7 @@ The **Verdant Spear** needs 2 sticks, 1 oak log, 2 slime balls, 2 fermented spid
 
 ### Mob Loot
 
-Powerful Bogged can drop an enchanted **Verdant Spear**.
+[Powerful Bogged](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#swamp-weapons) can drop an enchanted **Verdant Spear**.
 
 ## Usage
 
