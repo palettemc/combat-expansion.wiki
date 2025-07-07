@@ -61,7 +61,7 @@ The **Bogbane** is crafted with 1 stick, 2 oak logs, 2 brown mushrooms, and 2 li
 
 Zombies, when wielding the **Bogbane**, have a chance of dropping it upon death.
 
-Powerful Bogged can drop an enchanted **Bogbane**.
+[Powerful Bogged](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#swamp-weapons) can drop an enchanted **Bogbane**.
 
 ## Usage
 
