@@ -1,2 +1,5 @@
-> [!WARNING]
-> This page is incomplete.
+All "crossbows" in Combat Expansion are considered to be any custom weapon that uses a crossbow as its base item. Below is a list of all of these weapons.
+
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Dustpiercer"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/dustpiercer_hd.png" width=1.5%></img> Dustpiercer</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Gushbreaker"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/gushbreaker_hd.png" width=1.5%></img> Gushbreaker</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Weapons:-Sculk-Blaster"><img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/sculk_blaster_hd.png" width=1.5%></img> Sculk Blaster</a>
