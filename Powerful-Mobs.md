@@ -307,8 +307,91 @@ Level 5 Powerful Mobs can get any one of the following status effects permanentl
 
 Different Powerful Mobs can drop different types of weapons based on which biome they are from.
 
-All mobs will not only have their own biome-based loot, but will also have a generic loot table that each Powerful Mob has a chance of dropping. The only generic weapons include the claymores, daggers, battleaxes, and katanas.
+All mobs will not only have their own biome-based loot, but will also have a default loot table that each Powerful Mob has a chance of dropping. The only default weapons include the claymores, daggers, battleaxes, and katanas.
 
-### Level 1
+### Level 1 & 2
 
-#### Zombie
+#### Default Weapons
+
+The default weapons can be dropped by all mobs. Specific mobs, such as Powerful Zombies, Skeletons, Evokers, and Vindicators, are limited to this loot table and cannot drop anything but the weapons in this loot table.
+
+The default loot includes the following:
+
+|Weapon|Chance|
+|-|-|
+|*Nothing*|~14.29%||
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_dagger_hd.png" width=1.5%></img> Enchanted Diamond Dagger](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Daggers)|~42.86%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/iron_katana_hd.png" width=1.5%></img> Enchanted Iron Katana](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Katanas)|~28.57%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/iron_battleaxe_hd.png" width=1.5%></img> Enchanted Iron Battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|~14.29%|
+
+#### Snow Weapons
+
+The snow weapons can only be dropped by Powerful Strays.
+
+|Weapon|Chance|
+|-|-|
+|*Nothing*|~8.33%||
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_dagger_hd.png" width=1.5%></img> Enchanted Diamond Dagger](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Daggers)|25%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/iron_katana_hd.png" width=1.5%></img> Enchanted Iron Katana](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Katanas)|~16.66%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/iron_battleaxe_hd.png" width=1.5%></img> Enchanted Iron Battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|~8.33%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/frostbite_hd.png" width=1.5%></img> Enchanted Frostbite](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Frostbite)|~16.66%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/frostwhirl_axe_hd.png" width=1.5%></img> Enchanted Frostwhirl Axe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Frostwhirl-Axe)|~8.33%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/chillwind_hd.png" width=1.5%></img> Enchanted Chillwind Bow](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Chillwind-Bow)|~16.66%|
+
+#### Desert Weapons
+
+The desert weapons can only be dropped by Powerful Husks.
+
+|Weapon|Chance|
+|-|-|
+|*Nothing*|~9.09%||
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_dagger_hd.png" width=1.5%></img> Enchanted Diamond Dagger](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Daggers)|~27.27%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/iron_katana_hd.png" width=1.5%></img> Enchanted Iron Katana](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Katanas)|~18.18%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/iron_battleaxe_hd.png" width=1.5%></img> Enchanted Iron Battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|~9.09%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/venomous_glaive_hd.png" width=1.5%></img> Enchanted Venomous Glaive](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Venomous-Glaive)|~18.18%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/sandwhirl_sickle_hd.png" width=1.5%></img> Enchanted Sandwhirl Sickle](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Sandwhirl-Sickle)|~9.09%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/dustpiercer_hd.png" width=1.5%></img> Enchanted Dustpiercer](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Dustpiercer)|~9.09%|
+
+#### Swamp Weapons
+
+The swamp weapons can only be dropped by Powerful Bogged.
+
+|Weapon|Chance|
+|-|-|
+|*Nothing*|~8.33%||
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_dagger_hd.png" width=1.5%></img> Enchanted Diamond Dagger](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Daggers)|25%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/iron_katana_hd.png" width=1.5%></img> Enchanted Iron Katana](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Katanas)|~16.66%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/iron_battleaxe_hd.png" width=1.5%></img> Enchanted Iron Battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|~8.33%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/bogbane_hd.png" width=1.5%></img> Enchanted Bogbane](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Bogbane)|~16.66%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/verdant_spear_hd.png" width=1.5%></img> Enchanted Verdant Spear](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Verdant-Spear)|~16.66%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/mystery_bow_hd.png" width=1.5%></img> Enchanted Mystery Bow](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Mystery-Bow)|~8.33%|
+
+#### Ocean Weapons
+
+The ocean weapons can only be dropped by Powerful Drowned.
+
+|Weapon|Chance|
+|-|-|
+|*Nothing*|~7.69%||
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_dagger_hd.png" width=1.5%></img> Enchanted Diamond Dagger](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Daggers)|~23.08%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/iron_katana_hd.png" width=1.5%></img> Enchanted Iron Katana](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Katanas)|~15.38%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/iron_battleaxe_hd.png" width=1.5%></img> Enchanted Iron Battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|~7.69%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/cutlass_hd.png" width=1.5%></img> Enchanted Cutlass](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Cutlass)|~15.38%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/tidepiercer_hd.png" width=1.5%></img> Enchanted Tidepiercer](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Tidepiercer)|~7.69%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/aqua_bow_hd.png" width=1.5%></img> Enchanted Aqua Bow](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Aqua-Bow)|~15.38%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/gushbreaker_hd.png" width=1.5%></img> Enchanted Gushbreaker](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Gushbreaker)|~7.69%|
+
+#### Nether Weapons
+
+The nether weapons can only be dropped by Powerful Piglins, Piglin Brutes, Zombified Piglins, and Wither Skeletons.
+
+|Weapon|Chance|
+|-|-|
+|*Nothing*|~9.09%||
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/diamond_dagger_hd.png" width=1.5%></img> Enchanted Diamond Dagger](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Daggers)|~27.27%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/iron_katana_hd.png" width=1.5%></img> Enchanted Iron Katana](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Katanas)|~18.18%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/iron_battleaxe_hd.png" width=1.5%></img> Enchanted Iron Battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|~9.09%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/netherbane_hd.png" width=1.5%></img> Enchanted Netherbane](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Netherbane)|~9.09%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/infernal_trident_hd.png" width=1.5%></img> Enchanted Infernal Trident](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Infernal-Trident)|~9.09%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/doomcleaver_hd.png" width=1.5%></img> Enchanted Doomcleaver](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Doomcleaver)|~9.09%|
+|[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/blazefury_hd.png" width=1.5%></img> Enchanted Blazefury](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Blazefury)|~9.09%|
