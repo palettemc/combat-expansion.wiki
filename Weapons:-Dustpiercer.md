@@ -49,7 +49,7 @@ The **Dustpiercer** can be crafted with 1 crossbow, 2 fermented spider eyes, 2 s
 
 Pillagers holding a **Dustpiercer** can drop it upon death.
 
-Powerful Husks can drop an enchanted **Dustpiercer**.
+[Powerful Husks](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#desert-weapons) can drop an enchanted **Dustpiercer**.
 
 ## Usage
 
