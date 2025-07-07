@@ -395,3 +395,17 @@ The nether weapons can only be dropped by Powerful Piglins, Piglin Brutes, Zombi
 |[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/infernal_trident_hd.png" width=1.5%></img> Enchanted Infernal Trident](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Infernal-Trident)|~9.09%|
 |[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/doomcleaver_hd.png" width=1.5%></img> Enchanted Doomcleaver](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Doomcleaver)|~9.09%|
 |[<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/blazefury_hd.png" width=1.5%></img> Enchanted Blazefury](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Blazefury)|~9.09%|
+
+#### Extra Items
+
+Different mobs will drop various items other than weapons.
+
+For level 1 mobs, they will always drop the following extra items:
+
+|Mob|Item|Amount|
+|-|-|-|
+|Zombie, Husk, Drowned, Zombified Piglin|Rotten flesh|6-12|
+|Skeleton, Stray, Bogged, Wither Skeleton|Bone|6-12|
+|Evoker|Totem of undying|0-3|
+|Zombie, Husk, Drowned, Skeleton, Stray, Bogged|Iron ingot|8-16|
+|Piglin, Piglin Brute, Zombified Piglin, Wither Skeleton|Gold ingot|8-16|
