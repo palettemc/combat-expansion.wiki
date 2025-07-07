@@ -45,10 +45,6 @@ Crafting the **Toxicflare Bow** requires a bow, 2 diamonds, 2 fermented spider e
 
 <img width=25% src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/recipes/toxicflare_bow_recipe.png"></img>
 
-### Mob Loot
-
-Powerful Bogged can drop an enchanted **Toxicflare Bow**.
-
 ### Generated Loot
 
 The **Toxicflare Bow** can be found in Jungle Temple chests.
