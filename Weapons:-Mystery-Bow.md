@@ -47,7 +47,7 @@ Crafting the **Mystery Bow** requires a bow, 4 blaze powder,1 spider eye, 1 ferm
 
 ### Mob Loot
 
-Powerful Bogged can drop an enchanted **Mystery Bow**.
+[Powerful Bogged](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#swamp-weapons) can drop an enchanted **Mystery Bow**.
 
 ## Usage
 
