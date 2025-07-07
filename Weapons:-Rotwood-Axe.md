@@ -57,10 +57,6 @@ Crafting the **Rotwood Axe** needs 2 bamboo, 3 jungle wood, 3 vines, and 1 ferme
 
 <img width=25% src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/recipes/rotwood_axe_recipe.png"></img>
 
-### Mob Loot
-
-Powerful Bogged can drop an enchanted **Rotwood Axe**.
-
 ### Generated Loot
 
 The **Rotwood Axe** can be found in Jungle Temple chests.
