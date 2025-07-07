@@ -77,7 +77,7 @@ To craft the **Netherbane**, there needs to be 1 netherite sword, 1 netherite in
 
 ### Mob Loot
 
-Powerful Piglins, Piglin Brutes, Zombified Piglins, and Wither Skeletons can all drop an enchanted **Netherbane**.
+[Powerful Piglins](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons), [Piglin Brutes](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons), [Zombified Piglins](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons), and [Wither Skeletons](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons) can all drop an enchanted **Netherbane**.
 
 ## Usage
 
