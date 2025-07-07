@@ -214,24 +214,23 @@ Below is a table of every level 4 Powerful Mob and what weapons they hold.
 |Zombie, Husk, Drowned|Diamond sword|
 |Skeleton, Stray, Bogged|Bow|
 |Piglin, Zombified Piglin|Golden axe|
-|Piglin Brute|[Golden battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|
+|Piglin Brute|[Golden battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes) (60% chance of being a netherite axe instead)|
 |Wither Skeleton|Stone sword|
 |Vindicator|[Iron battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|
 
 Level 4 Powerful Evokers will carry 2 totems of undying.
 
-The Powerful Mob's weapon has an 80% chance of being enchanted.
-
+The Powerful Mob's weapon is always enchanted.
 #### Attributes
 
 Below is a table of every level 4 Powerful Mob and what their attributes are.
 
 |Mob|Attributes|
 |-|-|
-|Zombie, Husk, Drowned, Skeleton, Stray, Bogged, Piglin, Zombified Piglin, Wither Skeleton|Health: 50 (25 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.37<br>Base Damage: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 60%|
-|Piglin Brute|Health: 70 (35 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.37<br>Base Damage: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 60%<br>Armor: 5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
-|Evoker|Health: 70 (35 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.37<br>Base Damage: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 60%<br>Armor: 15 (7.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 2 (1 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
-|Vindicator|Health: 50 (25 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.37<br>Base Damage: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 60%<br>Armor: 15 (7.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 2 (1 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+|Zombie, Husk, Drowned, Skeleton, Stray, Bogged, Piglin, Zombified Piglin, Wither Skeleton|Health: 60 (30 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.39<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 70%|
+|Piglin Brute|Health: 80 (40 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.39<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 70%<br>Armor: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+|Evoker|Health: 80 (40 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.39<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 70%<br>Armor: 18 (9 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 4 (2 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+|Vindicator|Health: 60 (30 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.39<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 70%<br>Armor: 18 (9 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 4 (2 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 
 #### Effects
 
@@ -242,3 +241,74 @@ Level 4 Powerful Mobs can get any one of the following status effects permanentl
 |Resistance|I|20% chance|
 |Strength|I|20% chance|
 |Fire Resistance|N/A|20% chance|
+|Resistance|II|10% chance|
+|Strength|II|10% chance|
+
+---
+
+### Level 5
+
+#### Equipment
+
+Below is a table of every level 5 Powerful Mob and what armor they wear.
+
+|Mob|Armor|
+|-|-|
+|Zombie, Husk, Drowned, Skeleton, Stray, Bogged|Diamond helmet<br>Diamond chestplate<br>Diamond leggings<br>Diamond boots|
+|Piglin, Piglin Brute, Zombified Piglin, Wither Skeleton|Netherite helmet<br>Netherite chestplate<br>Netherite leggings<br>Netherite boots|
+
+All armor pieces will always be enchanted.
+
+Below is a table of every level 5 Powerful Mob and what weapons they hold.
+
+|Mob|Weapon|
+|-|-|
+|Zombie, Husk, Drowned|Diamond sword|
+|Skeleton, Stray, Bogged|Bow|
+|Piglin, Zombified Piglin|Golden axe|
+|Piglin Brute|Netherite axe|
+|Wither Skeleton|Stone sword|
+|Vindicator|[Iron battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|
+
+Level 5 Powerful Evokers will carry 3 totems of undying.
+
+The Powerful Mob's weapon is always enchanted.
+
+#### Attributes
+
+Below is a table of every level 5 Powerful Mob and what their attributes are.
+
+|Mob|Attributes|
+|-|-|
+|Zombie, Husk, Drowned, Skeleton, Stray, Bogged, Piglin, Zombified Piglin, Wither Skeleton|Health: 80 (40 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.4<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 80%|
+|Piglin Brute|Health: 100 (50 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.4<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 80%<br>Armor: 9 (4.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+|Evoker|Health: 100 (50 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.4<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 80%<br>Armor: 20 (10 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 6 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+|Vindicator|Health: 80 (40 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.4<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 80%<br>Armor: 20 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 6 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+
+Powerful Piglins cannot trade or be distracted by gold at level 5.
+
+#### Effects
+
+Level 5 Powerful Mobs can get any one of the following status effects permanently:
+
+|Effect|Level|Chance|
+|-|-|-|
+|Resistance|I|20% chance|
+|Strength|I|20% chance|
+|Fire Resistance|N/A|20% chance|
+|Resistance|II|10% chance|
+|Strength|II|10% chance|
+|Resistance|III|5% chance|
+|Strength|III|3% chance|
+
+---
+
+## Loot Tables
+
+Different Powerful Mobs can drop different types of weapons based on which biome they are from.
+
+All mobs will not only have their own biome-based loot, but will also have a generic loot table that each Powerful Mob has a chance of dropping. The only generic weapons include the claymores, daggers, battleaxes, and katanas.
+
+### Level 1
+
+#### Zombie
