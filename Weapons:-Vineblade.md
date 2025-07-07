@@ -64,10 +64,6 @@ Crafting a **Vineblade** requires 1 bamboo, 2 jungle wood, 2 diamonds, and 4 mos
 
 <img width=25% src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/recipes/vineblade_recipe.png"></img>
 
-### Mob Loot
-
-Powerful Bogged can drop an enchanted **Vineblade**.
-
 ### Generated Loot
 
 The **Vineblade** can be found in Jungle Temple chests.
