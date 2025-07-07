@@ -71,7 +71,7 @@ Crafting the **Infernal Trident** requires a trident, 4 blaze rods, 3 magma bloc
 
 ### Mob Loot
 
-Powerful Piglins, Piglin Brutes, Zombified Piglins, and Wither Skeletons can all drop an enchanted **Infernal Trident**.
+[Powerful Piglins](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons), [Piglin Brutes](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons), [Zombified Piglins](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons), and [Wither Skeletons](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons) can all drop an enchanted **Infernal Trident**.
 
 ## Usage
 
