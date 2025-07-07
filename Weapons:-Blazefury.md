@@ -47,7 +47,7 @@ To craft the **Blazefury**, there needs to be 1 bow, 2 diamonds, 2 fire charges,
 
 ### Mob Loot
 
-Powerful Piglins, Piglin Brutes, Zombified Piglins, and Wither Skeletons can all drop an enchanted **Blazefury**.
+[Powerful Piglins](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons), [Piglin Brutes](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons), [Zombified Piglins](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons), and [Wither Skeletons](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#nether-weapons) can all drop an enchanted **Blazefury**.
 
 ## Usage
 
