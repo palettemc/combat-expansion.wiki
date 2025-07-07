@@ -47,7 +47,7 @@ The **Gushbreaker** is crafted with 1 crossbow, 2 soul sand, 2 dried kelp blocks
 
 ### Mob Loot
 
-Powerful Drowned can drop an enchanted **Gushbreaker**.
+[Powerful Drowned](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#ocean-weapons) can drop an enchanted **Gushbreaker**.
 
 ## Usage
 
