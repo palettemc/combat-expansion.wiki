@@ -49,7 +49,7 @@ The **Chillwind Bow** can be crafted with a bow, 4 amethyst shards, and 4 blue i
 
 Strays, when wielding the **Chillwind Bow**, have a chance of dropping it upon death.
 
-Powerful Strays can drop an enchanted **Chillwind Bow**.
+[Powerful Strays](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#snow-weapons) can drop an enchanted **Chillwind Bow**.
 
 ## Usage
 
