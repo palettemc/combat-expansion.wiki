@@ -71,7 +71,7 @@ Crafting the **Tidepiercer** requires 2 sticks, 1 iron block, 2 copper ingots, a
 
 ### Mob Loot
 
-Powerful Drowned can drop an enchanted **Tidepiercer**.
+[Powerful Drowned](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#ocean-weapons) can drop an enchanted **Tidepiercer**.
 
 ### Generated Loot
 
