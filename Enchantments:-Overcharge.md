@@ -1,7 +1,4 @@
-> [!WARNING]
-> This enchantment cannot be obtained as of Combat Expansion version 1.0.1
-
-**Overcharge** is a treasure enchantment that increases the damage an arrow the longer the bow is drawn for.
+**Overcharge** is a treasure enchantment that increases the damage an arrow deals the longer the bow is drawn for.
 
 <table>
     <thead>
@@ -33,7 +30,7 @@
 
 ## Obtaining
 
-Currently, the **Overcharge** enchantment cannot be obtained.
+The **Overcharge** enchantment can be obtained from Ominous Vaults in Trial Chambers.
 
 ## Usage
 
