@@ -53,6 +53,8 @@ Crafting the **Cutlass** only needs a stick, 2 iron ingots, 2 copper ingots, and
 
 ### Mob Loot
 
+Drowned can drop the **Cutlass** upon death.
+
 [Powerful Drowned](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs#ocean-weapons) can drop an enchanted **Cutlass**.
 
 ### Generated Loot
