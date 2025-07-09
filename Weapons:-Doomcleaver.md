@@ -55,7 +55,7 @@ The **Doomcleaver** is an axe that can be used to push enemies away or scare off
 
 Crafting the **Doomcleaver** needs 1 netherite axe, 1 netherite ingot, 2 gold blocks, 1 gold ingot, 2 fire charges, and 2 wind charges.
 
-<img width=25% src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/recipes/netherbane_recipe.png"></img>
+<img width=25% src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/recipes/doomcleaver_recipe.png"></img>
 
 ### Mob Loot
 
