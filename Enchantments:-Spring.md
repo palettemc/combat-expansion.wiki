@@ -42,4 +42,4 @@ For every level of **Spring**, the jump strength of the user is increased by 0.1
 |II|3.38 blocks|
 |III|4.63 blocks|
 
-On top of this, 1.5 blocks of safe fall distance per level is added to make sure the user can fall an extra 4 blocks on their way down.
+On top of this, 1.5 blocks of safe fall distance per level is added to make sure the user can fall an extra 3 blocks on their way down.
