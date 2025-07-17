@@ -28,6 +28,6 @@ The **Discharge** enchantment can be obtained from enchanting tables or from vil
 
 ## Usage
 
-This enchantment will add 5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage to the player's mace by default.
+This enchantment will add 5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>) damage to the player's mace.
 
 When a player smashes an entity with this enchantment applied to their mace, lightning will strike. This will only happen if the player has fallen at least 4 blocks. Unlike the Channeling enchantment for tridents, **Discharge** does not require a thunderstorm, nor does the player need to be in the overworld.
