@@ -6,7 +6,9 @@ List of all regular enchantments (Not curses):
 
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Combo">Combo</a>
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Counter-Attack">Counter Attack</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Crushing">Crushing</a>
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Deflection">Deflection</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Discharge">Discharge</a>
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Double-Jump">Double Jump</a>
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Enrichment">Enrichment</a>
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Fuse-Shot">Fuse Shot</a>
