@@ -37,10 +37,10 @@ Enchantments
 
 <br>
 
-<a href="https://github.com/palettemc/combat-expansion/wiki/Other-Features-Category">
-<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/serpents_fang_hd.png" width=5%></img>
+<a href="https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs">
+<img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/white_pixel_skull_hd.png" width=5%></img>
 
-Other Features
+Powerful Mobs
 </a>
 
 ### Other Pages
