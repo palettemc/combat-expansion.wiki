@@ -34,10 +34,12 @@ The **Spring** enchantment can be obtained from enchanting tables or by trading 
 
 ## Usage
 
-For every level of **Spring**, the jump strength of the user is increased by 0.09. Below is a table of the estimated jump height for every level of **Spring**.
+For every level of **Spring**, the jump strength of the user is increased by 0.15. Below is a table of the estimated jump height for every level of **Spring**.
 
 |Level|Jump height|
 |-|-|
-|I|1.68 blocks|
-|II|2.22 blocks|
-|III|2.82 blocks|
+|I|2.25 blocks|
+|II|3.38 blocks|
+|III|4.63 blocks|
+
+On top of this, 1.5 blocks of safe fall distance per level is added to make sure the user can fall an extra 4 blocks on their way down.
