@@ -34,6 +34,9 @@ For a Powerful Mob to spawn, the game checks every mob which has not attempted t
 |4|1%|
 |5|1.43%|
 
+> [!NOTE]
+> Powerful Vexes will always be summoned by Powerful Evokers
+
 Since Powerful Mobs can be naturally spawned in by any means, they can spawn from monster spawners, spawn eggs, trial spawners, etc.
 
 ## All Powerful Mobs
@@ -52,6 +55,7 @@ Not every hostile mob can become Powerful. Only a select few can. The list below
 - Wither Skeleton
 - Evoker
 - Vindicator
+- Vex
 
 ## Gear and Attributes
 
@@ -59,7 +63,7 @@ Different levels of Powerful Mobs wear different equipment and have different at
 
 Some attributes and rules are shared across all levels. The list below includes those attributes and rules.
 
-- Scale is always 125% of the original size
+- Scale is always 125% of the original size (Vexes are an exception, being 250% of their original size instead)
 - Cannot drop armor or weapons upon death
 - Cannot pick up other gear
 - Cannot be a baby
@@ -83,7 +87,7 @@ Below is a table of every level 1 Powerful Mob and what weapons they hold.
 
 |Mob|Weapon|
 |-|-|
-|Zombie, Husk, Drowned|Iron sword|
+|Zombie, Husk, Drowned, Vex|Iron sword|
 |Skeleton, Stray, Bogged|Bow|
 |Piglin, Zombified Piglin|Golden sword|
 |Piglin Brute|Golden axe|
@@ -100,6 +104,7 @@ Below is a table of every level 1 Powerful Mob and what their attributes are.
 |Piglin Brute|Health: 60 (30 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.35<br>Base Damage: 4 (2 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 40%|
 |Evoker|Health: 60 (30 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.35<br>Base Damage: 4 (2 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 40%<br>Armor: 10 (5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 |Vindicator|Health: 40 (20 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.35<br>Base Damage: 4 (2 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 40%<br>Armor: 10 (5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+|Vex|Health: 20 (10 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Base Damage: 4 (2 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img><br>Armor: 3 (1.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 1 (0.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 
 ---
 
@@ -124,6 +129,7 @@ Below is a table of every level 2 Powerful Mob and what weapons they hold.
 |Piglin Brute|Golden axe|
 |Wither Skeleton|Stone sword|
 |Vindicator|Iron axe|
+|Vex|Iron sword|
 
 Level 2 Powerful Evokers will carry 1 totem of undying.
 
@@ -137,6 +143,7 @@ Below is a table of every level 2 Powerful Mob and what their attributes are.
 |Piglin Brute|Health: 60 (30 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.35<br>Base Damage: 6 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 50%<br>Armor: 3 (1.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 |Evoker|Health: 60 (30 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.35<br>Base Damage: 6 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 50%<br>Armor: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 |Vindicator|Health: 40 (20 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.35<br>Base Damage: 6 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 50%<br>Armor: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+|Vex|Health: 30 (15 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Base Damage: 5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img><br>Armor: 5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 3 (1.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 
 ---
 
@@ -167,10 +174,13 @@ Below is a table of every level 3 Powerful Mob and what weapons they hold.
 |Piglin Brute|[Golden battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|
 |Wither Skeleton|Stone sword|
 |Vindicator|[Iron battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|
+|Vex|Iron sword|
 
 Level 3 Powerful Evokers will carry 2 totems of undying.
 
-The Powerful Mob's weapon has an 80% chance of being enchanted.
+Level 3 Powerful Vexes will carry 1 totem of undying.
+
+The Powerful Mob's weapon has an 80% chance of being enchanted. Vexes will always have their weapon enchanted.
 
 #### Attributes
 
@@ -182,10 +192,11 @@ Below is a table of every level 3 Powerful Mob and what their attributes are.
 |Piglin Brute|Health: 70 (35 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.37<br>Base Damage: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 60%<br>Armor: 5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 |Evoker|Health: 70 (35 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.37<br>Base Damage: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 60%<br>Armor: 15 (7.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 2 (1 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 |Vindicator|Health: 50 (25 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.37<br>Base Damage: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 60%<br>Armor: 15 (7.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 2 (1 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+|Vex|Health: 35 (17.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Base Damage: 7 (3.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img><br>Armor: 7 (3.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 
 #### Effects
 
-Level 3 Powerful Mobs can get any one of the following status effects permanently:
+Level 3 Powerful Mobs (except vexes) can get any one of the following status effects permanently:
 
 |Effect|Level|Chance|
 |-|-|-|
@@ -212,7 +223,7 @@ Below is a table of every level 4 Powerful Mob and what weapons they hold.
 
 |Mob|Weapon|
 |-|-|
-|Zombie, Husk, Drowned|Diamond sword|
+|Zombie, Husk, Drowned, Vex|Diamond sword|
 |Skeleton, Stray, Bogged|Bow|
 |Piglin, Zombified Piglin|Golden axe|
 |Piglin Brute|[Golden battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes) (60% chance of being a netherite axe instead)|
@@ -220,6 +231,8 @@ Below is a table of every level 4 Powerful Mob and what weapons they hold.
 |Vindicator|[Iron battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|
 
 Level 4 Powerful Evokers will carry 2 totems of undying.
+
+Level 4 Powerful Vexes will carry 1 totem of undying.
 
 The Powerful Mob's weapon is always enchanted.
 #### Attributes
@@ -232,10 +245,11 @@ Below is a table of every level 4 Powerful Mob and what their attributes are.
 |Piglin Brute|Health: 80 (40 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.39<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 70%<br>Armor: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 |Evoker|Health: 80 (40 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.39<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 70%<br>Armor: 18 (9 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 4 (2 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 |Vindicator|Health: 60 (30 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.39<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 70%<br>Armor: 18 (9 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 4 (2 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+|Vex|Health: 40 (20 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Base Damage: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img><br>Armor: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 6 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 
 #### Effects
 
-Level 4 Powerful Mobs can get any one of the following status effects permanently:
+Level 4 Powerful Mobs (except vexes) can get any one of the following status effects permanently:
 
 |Effect|Level|Chance|
 |-|-|-|
@@ -270,8 +284,11 @@ Below is a table of every level 5 Powerful Mob and what weapons they hold.
 |Piglin Brute|Netherite axe|
 |Wither Skeleton|Stone sword|
 |Vindicator|[Iron battleaxe](https://github.com/palettemc/combat-expansion/wiki/Weapons:-Battleaxes)|
+|Vex|Netherite sword|
 
 Level 5 Powerful Evokers will carry 3 totems of undying.
+
+Level 5 Powerful Vexes will carry 1 totem of undying.
 
 The Powerful Mob's weapon is always enchanted.
 
@@ -285,12 +302,13 @@ Below is a table of every level 5 Powerful Mob and what their attributes are.
 |Piglin Brute|Health: 100 (50 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.4<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 80%<br>Armor: 9 (4.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 |Evoker|Health: 100 (50 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.4<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 80%<br>Armor: 20 (10 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 6 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 |Vindicator|Health: 80 (40 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.4<br>Base Damage: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 80%<br>Armor: 20 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 6 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+|Vex|Health: 50 (25 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Base Damage: 9 (4.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img><br>Armor: 10 (5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 
 Powerful Piglins cannot trade or be distracted by gold at level 5.
 
 #### Effects
 
-Level 5 Powerful Mobs can get any one of the following status effects permanently:
+Level 5 Powerful Mobs (except vexes) can get any one of the following status effects permanently:
 
 |Effect|Level|Chance|
 |-|-|-|
@@ -309,6 +327,9 @@ Level 5 Powerful Mobs can get any one of the following status effects permanentl
 Different Powerful Mobs can drop different types of weapons based on which biome they are from.
 
 All mobs will not only have their own biome-based loot, but will also have a default loot table that each Powerful Mob has a chance of dropping. The only default weapons include the claymores, daggers, battleaxes, and katanas.
+
+> [!NOTE]
+> Powerful Vexes do not drop any loot
 
 ### Default Weapons
 
