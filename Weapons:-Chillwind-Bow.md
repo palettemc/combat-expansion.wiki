@@ -20,7 +20,7 @@ The **Chillwind Bow** is a magical variant of the bow that shoots shockwaves, li
             <td rowspan=2 width=25%>Durability</td>
         </tr>
         <tr>
-            <td rowspan=2>384</td>
+            <td rowspan=2>450</td>
         </tr>
         <tr>
             <td rowspan=2 width=25%>Effects</td>
