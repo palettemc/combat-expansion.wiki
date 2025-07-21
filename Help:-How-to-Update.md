@@ -27,4 +27,4 @@ All weapons can simply be updated to their newer versions by holding the weapon 
 
 ### Armors
 
-All worn armor pieces are also automatically updated. Instead of holding the armor piece in the hand, it should be worn in the correct slot. Similar to updating weapons, this will only modify attributes and functionality.
+All worn armor pieces are also automatically updated. Instead of holding the armor piece in the hand, it should be worn in the correct slot. Similar to updating weapons, this will only modify attributes and functionality, and will not modify the name or enchantments.
