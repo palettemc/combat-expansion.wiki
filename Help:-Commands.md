@@ -22,13 +22,33 @@ Similar to giving items, this command also runs with the target selector "@s". S
 
 [Powerful Mobs](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs) can be summoned by typing `/function combat_expansion:_spawn/powerful_[mob]/[level]`.
 
-`[mob]` is replaced with the name of the mob that you are trying to summon.
+`[mob]` is replaced with the name of the mob that you are trying to summon. It can be any of the following:
+- `zombie`
+- `husk`
+- `drowned`
+- `skeleton`
+- `stray`
+- `bogged`
+- `piglin`
+- `piglin_brute`
+- `zombified_piglin`
+- `wither_skeleton`
+- `vindicator`
+- `evoker`
 
 `level` can be any of the following:
 - `auto` - sets the Powerful Mob's level based on the player's playtime
 - `lvl1` - set the level to level 1
-- `lvl1` - set the level to level 1
-- `lvl1` - set the level to level 1
+- `lvl2` - set the level to level 2
+- `lvl3` - set the level to level 3
+- `lvl4` - set the level to level 4
+- `lvl5` - set the level to level 5
+
+Here is an example of the command being used to summon a level 3 Powerful Vindicator:
+
+```
+/function combat_expansion:_spawn/powerful_vindicator/lvl3
+```
 
 ## Warnings
 
