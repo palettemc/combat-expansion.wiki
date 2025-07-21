@@ -20,7 +20,7 @@ The **Gushbreaker** is a blue crossbow that, when hitting an entity, launches th
             <td rowspan=2 width=25%>Durability</td>
         </tr>
         <tr>
-            <td rowspan=2>465</td>
+            <td rowspan=2>500</td>
         </tr>
         <tr>
             <td rowspan=2 width=25%>Built-in Enchantments</td>
