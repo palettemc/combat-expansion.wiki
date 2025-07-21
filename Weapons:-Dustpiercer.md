@@ -20,7 +20,7 @@ The **Dustpiercer** is a variant of the crossbow. It shoots nauseating arrows at
             <td rowspan=2 width=25%>Durability</td>
         </tr>
         <tr>
-            <td rowspan=2>465</td>
+            <td rowspan=2>550</td>
         </tr>
         <tr>
             <td rowspan=2 width=25%>Effects</td>
