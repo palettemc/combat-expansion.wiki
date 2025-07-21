@@ -20,7 +20,7 @@ The **Blazefury** is a fiery bow that can explode mobs upon hitting one.
             <td rowspan=2 width=25%>Durability</td>
         </tr>
         <tr>
-            <td rowspan=2>384</td>
+            <td rowspan=2>1000</td>
         </tr>
         <tr>
             <td rowspan=2 width=25%>Built-in Enchantments</td>
