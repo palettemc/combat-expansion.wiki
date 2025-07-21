@@ -20,7 +20,7 @@ The **Sculk Blaster** is a Warden-like crossbow that shoots sonically charged sh
             <td rowspan=2 width=25%>Durability</td>
         </tr>
         <tr>
-            <td rowspan=2>465</td>
+            <td rowspan=2>1250</td>
         </tr>
         <tr>
             <td rowspan=2 width=25%>Built-in Enchantments</td>
