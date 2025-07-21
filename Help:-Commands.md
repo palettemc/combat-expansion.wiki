@@ -4,7 +4,7 @@ Combat Expansion comes in with a few commands you can use for any purpose you li
 
 ### View all Items
 
-To view all of the items, like weapons, armors, etc., type `/function combat_expansion:_all_items` in chat. Doing this will present you with an interactive list of everything to choose from.
+To view all of the items, like weapons, armors, and spawn eggs, type `/function combat_expansion:_all_items` in chat. Doing this will present you with an interactive list of everything to choose from.
 
 ### Give an Item
 
@@ -17,6 +17,18 @@ If you are planning on using this command in command blocks, know that the comma
 `/function combat_expansion:_reset_cooldowns` will reset all of your weapon cooldowns.
 
 Similar to giving items, this command also runs with the target selector "@s". So, to run this for other players, type `/execute as @p run function combat_expansion:_reset_cooldowns`.
+
+### Spawning Powerful Mobs
+
+[Powerful Mobs](https://github.com/palettemc/combat-expansion/wiki/Powerful-Mobs) can be summoned by typing `/function combat_expansion:_spawn/powerful_[mob]/[level]`.
+
+`[mob]` is replaced with the name of the mob that you are trying to summon.
+
+`level` can be any of the following:
+- `auto` - sets the Powerful Mob's level based on the player's playtime
+- `lvl1` - set the level to level 1
+- `lvl1` - set the level to level 1
+- `lvl1` - set the level to level 1
 
 ## Warnings
 
