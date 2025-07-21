@@ -66,6 +66,7 @@ Some attributes and rules are shared across all levels. The list below includes 
 - (If applicable) Will always break doors
 - (If applicable) Cannot convert into a Zombified Piglin when in the Overworld
 - All of the worn armor is unbreakable, so that Powerful Mobs such as Zombies do not burn in the day
+- Powerful Evokers are always inflicted with Regeneration I for an unlimited amount of time
 
 ### Level 1
 
