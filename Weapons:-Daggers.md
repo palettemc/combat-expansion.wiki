@@ -44,7 +44,7 @@
             <td rowspan=2 width=25%>Durability</td>
         </tr>
         <tr>
-            <td rowspan=1>Iron: 250<br>Diamond: 1561<br>Netherite: 2031</td>
+            <td rowspan=1>Iron: 750<br>Diamond: 1561<br>Netherite: 2031</td>
         </tr>
         <tr>
             <td rowspan=2 width=25%>Rarity</td>
