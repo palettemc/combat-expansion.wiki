@@ -46,4 +46,5 @@ Powerful Mobs
 ### Other Pages
 
 - [How to Install](https://github.com/palettemc/combat-expansion/wiki/Help:-How-to-Install)
+- [How to Update](https://github.com/palettemc/combat-expansion/wiki/Help:-How-to-Update)
 - [Commands](https://github.com/palettemc/combat-expansion/wiki/Help:-Commands)
