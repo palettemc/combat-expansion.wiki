@@ -35,7 +35,7 @@ For a Powerful Mob to spawn, the game checks every mob which has not attempted t
 |5|1.43%|
 
 > [!NOTE]
-> Powerful Vexes will always be summoned by Powerful Evokers
+> Vexes summoned by Powerful Evokers will always be Powerful Vexes
 
 Since Powerful Mobs can be naturally spawned in by any means, they can spawn from monster spawners, spawn eggs, trial spawners, etc.
 
