@@ -32,4 +32,4 @@ When shooting an arrow using a bow enchanted with **Fuse Shot**, there is a 50% 
 
 The explosion power of the arrow will vary. If the arrow hits a block, the explosion power will be 2.5. If the arrow hits an entity, then the explosion power will be 2.
 
-The only way of blocking or stopping the explosion is by blocking downwards, since the explosion is summoned at the victim's feet.
+The only way of blocking or stopping the explosion using a shield is by blocking downwards, since the explosion is summoned at the victim's feet.
