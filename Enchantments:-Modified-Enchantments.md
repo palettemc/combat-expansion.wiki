@@ -20,7 +20,7 @@ For aquatic mobs, the first level grants +2 (1 <img src="https://github.com/pale
 
 **Thorns** used to only have a chance of dealing a small amount of damage to the attacker.
 
-Now, this enchantment deals more damage to the attacker the lower the victim is. The chance of returning damage is also now 100%. Below is a table for every health value, as well as how much damage is dealt per level to the attacker when taking damage.
+Now, this enchantment deals more damage to the attacker the lower the victim is. The chance of returning damage is also now 100%. Below is a table for every health value of the victim, as well as how much damage is dealt per level to the attacker when taking damage.
 
 |Health|Level I Damage|Level II Damage|Level III Damage|
 |-|-|-|-|
