@@ -30,4 +30,4 @@ The **Thunderbolt** enchantment can be found in large Ocean Ruin chests.
 
 When a crossbow with **Thunderbolt** shoots its arrows, the arrow has a 60% chance of striking lightning when hitting a mob.
 
-If the crossbow has Multishot, then every arrow will have its own individual chance of striking lightning, which means that some arrows will strike lightning and some won't.
+If the crossbow used has Multishot, then every arrow will have its own individual chance of striking lightning, which means that some arrows will strike lightning and some won't.
