@@ -24,7 +24,7 @@
 
 ## Obtaining
 
-The **Thunderbolt** enchantment can be found in Ocean Ruin chests.
+The **Thunderbolt** enchantment can be found in large Ocean Ruin chests.
 
 ## Usage
 
