@@ -105,4 +105,6 @@ The second ability of the **Reinforced Trident** is the **Lightning Blast**. Thi
 
 Using this ability grants the user Resistance 255 for 1 second to avoid damage from the lightning.
 
+The **Lightning Blast** ability cannot damage wolves, cats, parrots, villagers, iron golems, or zombie villagers.
+
 **Lightning Blast** has a 30-second cooldown. It cannot be blocked with a shield.
