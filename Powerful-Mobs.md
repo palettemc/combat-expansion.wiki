@@ -231,7 +231,7 @@ Level 3 Powerful Mobs (except vexes) can spawn with the Absorption effect perman
 
 |Level|Chance|
 |-|-|
-|No absorption|40%|
+|No absorption|40% chance|
 |I|20% chance|
 |II|20% chance|
 |III|20% chance|
@@ -297,7 +297,7 @@ Level 4 Powerful Mobs (except vexes) can spawn with the Absorption effect perman
 
 |Level|Chance|
 |-|-|
-|No absorption|60%|
+|No absorption|40% chance|
 |II|20% chance|
 |III|20% chance|
 |IV|20% chance|
@@ -369,7 +369,7 @@ Level 5 Powerful Mobs (except vexes) can spawn with the Absorption effect perman
 
 |Level|Chance|
 |-|-|
-|No absorption|40%|
+|No absorption|40% chance|
 |III|20% chance|
 |IV|20% chance|
 |V|20% chance|
