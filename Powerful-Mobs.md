@@ -752,6 +752,12 @@ Different mobs will drop various items, such as resources, other than weapons. E
 |Skeleton, Stray, Bogged, Wither Skeleton|Bone|6-12|
 |Evoker|Totem of undying|0-3|
 |Zombie, Husk, Drowned, Skeleton, Stray, Bogged|Diamond|1-4|
+|Piglin, Piglin Brute, Zombified Piglin|Gold ingot|1-4|
+|Piglin, Piglin Brute, Zombified Piglin|Block of Gold|1|
+|Wither Skeleton|Coal|1-4|
+|Wither Skeleton|Block of Coal|1|
+|Vindicator, Evoker|Emerlad|1-4|
+|Vindicator, Evoker|Block of Emerald|1|
 |Any|Iron ingot|6-13|
 
 #### Level 3
@@ -762,6 +768,12 @@ Different mobs will drop various items, such as resources, other than weapons. E
 |Skeleton, Stray, Bogged, Wither Skeleton|Bone|6-12|
 |Evoker|Totem of undying|0-3|
 |Zombie, Husk, Drowned, Skeleton, Stray, Bogged|Diamond|1-6|
+|Piglin, Piglin Brute, Zombified Piglin|Gold ingot|2-6|
+|Piglin, Piglin Brute, Zombified Piglin|Block of Gold|1|
+|Wither Skeleton|Coal|2-6|
+|Wither Skeleton|Block of Coal|1|
+|Vindicator, Evoker|Emerlad|2-6|
+|Vindicator, Evoker|Block of Emerald|1|
 |Any|Iron ingot|4-11|
 
 #### Level 4
@@ -773,6 +785,12 @@ Different mobs will drop various items, such as resources, other than weapons. E
 |Evoker|Totem of undying|0-3|
 |Zombie, Husk, Drowned, Skeleton, Stray, Bogged|Diamond|4-11|
 |Piglin, Piglin Brute, Zombified Piglin, Wither Skeleton|Netherite scrap|1-2|
+|Piglin, Piglin Brute, Zombified Piglin|Gold ingot|3-7|
+|Piglin, Piglin Brute, Zombified Piglin|Block of Gold|1-2|
+|Wither Skeleton|Coal|3-7|
+|Wither Skeleton|Block of Coal|1-2|
+|Vindicator, Evoker|Emerlad|3-7|
+|Vindicator, Evoker|Block of Emerald|1-2|
 |Any|Iron ingot|2-6|
 
 #### Level 5
@@ -784,5 +802,11 @@ Different mobs will drop various items, such as resources, other than weapons. E
 |Evoker|Totem of undying|3|
 |Zombie, Husk, Drowned, Skeleton, Stray, Bogged|Diamond|6-14|
 |Piglin, Piglin Brute, Zombified Piglin, Wither Skeleton|Netherite scrap|1-4|
+|Piglin, Piglin Brute, Zombified Piglin|Gold ingot|5-8|
+|Piglin, Piglin Brute, Zombified Piglin|Block of Gold|2|
+|Wither Skeleton|Coal|5-8|
+|Wither Skeleton|Block of Coal|2|
+|Vindicator, Evoker|Emerlad|5-8|
+|Vindicator, Evoker|Block of Emerald|2|
 
 ---
