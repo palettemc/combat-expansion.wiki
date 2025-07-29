@@ -73,7 +73,8 @@ Some attributes and rules are shared across all levels. The list below includes 
 - Piglins and Piglin Brutes cannot convert into a Zombified Piglin when in the Overworld
 - All of the worn armor is unbreakable
 - Powerful Evokers are always inflicted with Regeneration I for an unlimited amount of time
-- All Powerful Mobs can attack their target from 60 blocks away at levels 1 and 2, 80 blocks at level 3, and 100 blocks at levels 4 and 5
+- All Powerful Mobs can see their target from 60 blocks away at levels 1 and 2, 80 blocks at level 3, and 100 blocks at levels 4 and 5
+- Any arrow shot by a Powerful Mob is always a critical arrow
 
 ### Level 1
 
