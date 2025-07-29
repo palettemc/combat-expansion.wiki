@@ -33,3 +33,11 @@ Now, this enchantment deals more damage to the attacker the lower the victim is.
 |20%-39%|2.5 (1.25 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|7.5 (3.75 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|
 |10%-19%|2.66 (1.33 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|5.32 (2.66 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|8 (4 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|
 |1%-9%|3 (1.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|6 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|9 (4.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)|
+
+### Multishot & Piercing
+
+Both of these enchantments are compatible and can now be put on the same crossbow.
+
+### Channeling
+
+There are no requirements to striking lightning when throwing a Channeling trident, except for when the trident hits a lightning rod. This means that there is no need for a thunderstorm, or for the target to be exposed to the sky to be struck by lightning.
