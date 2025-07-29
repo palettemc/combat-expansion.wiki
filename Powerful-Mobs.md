@@ -69,10 +69,11 @@ Some attributes and rules are shared across all levels. The list below includes 
 - Cannot drop armor or weapons upon death
 - Cannot pick up other gear
 - Cannot be a baby
-- (If applicable) Will always break doors
-- (If applicable) Cannot convert into a Zombified Piglin when in the Overworld
-- All of the worn armor is unbreakable, so that Powerful Mobs such as Zombies do not burn in the day
+- (If applicable) Can break doors
+- Piglins and Piglin Brutes cannot convert into a Zombified Piglin when in the Overworld
+- All of the worn armor is unbreakable
 - Powerful Evokers are always inflicted with Regeneration I for an unlimited amount of time
+- All Powerful Mobs can attack their target from 60 blocks away at levels 1 and 2, 80 blocks at level 3, and 100 blocks at levels 4 and 5
 
 ### Level 1
 
@@ -736,6 +737,12 @@ Different mobs will drop various items, such as resources, other than weapons. E
 |Evoker|Totem of undying|0-3|
 |Zombie, Husk, Drowned, Skeleton, Stray, Bogged|Iron ingot|8-16|
 |Piglin, Piglin Brute, Zombified Piglin, Wither Skeleton|Gold ingot|8-16|
+|Piglin, Piglin Brute, Zombified Piglin|Gold ingot|1-3|
+|Piglin, Piglin Brute, Zombified Piglin|Block of Gold|0-1|
+|Wither Skeleton|Coal|1-3|
+|Wither Skeleton|Block of Coal|0-1|
+|Vindicator, Evoker|Emerlad|1-3|
+|Vindicator, Evoker|Block of Emerald|0-1|
 
 #### Level 2
 
