@@ -5,7 +5,7 @@ Combat Expansion is a Minecraft Dungeons-inspired data pack adding many new equi
 
 This wiki will let you know of everything mentioned above. It explains the function, recipe, and more.
 
-If you do not have the data pack or resource pack, you can download it from the [Modrinth page](https://modrinth.com/datapack/cmbt-exp).
+If you do not have the data pack or resource pack, you can download it from the [Modrinth page](https://modrinth.com/datapack/cmbt-exp). You can download the data pack as a mod to automatically add the data pack and resource pack to your created worlds. The mod version works for Fabric, Forge, NeoForge, and Quilt.
 
 ---
 
