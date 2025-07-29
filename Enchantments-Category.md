@@ -15,6 +15,7 @@ List of all regular enchantments (Not curses):
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Gravebolt">Gravebolt</a>
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Leeching">Leeching</a>
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Overcharge">Overcharge</a>
+- <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Puncturing">Puncturing</a>
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Redemption">Redemption</a>
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Rush">Rush</a>
 - <a href="https://github.com/palettemc/combat-expansion/wiki/Enchantments:-Spring">Spring</a>
