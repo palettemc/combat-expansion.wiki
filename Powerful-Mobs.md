@@ -2,9 +2,11 @@ Powerful Mobs are stronger variants of hostile mobs that wear strong armor and w
 
 ## Spawning
 
-Powerful Mobs have different levels, which is what define their stats and equipment. Their levels range from 1 to 5, with 1 being the weakest and 5 being the strongest.
+Powerful Mobs have different levels, which define their stats and equipment. Their levels range from 1 to 5, with 1 being the weakest and 5 being the strongest.
 
 Every player stores their own Powerful Mob level as data. This is so that different players experience varying difficulties with Powerful Mobs.
+
+For a Powerful Mob to spawn, there needs to be a 3×3 area of empty space above the default mob's head. For example, a zombie can only be a Powerful Zombie if there is empty space above its head. This is to avoid suffocation upon spawning. This condition does not affect spawning using commands or spawn eggs.
 
 ### Levelling up
 
@@ -106,6 +108,15 @@ Below is a table of every level 1 Powerful Mob and what their attributes are.
 |Vindicator|Health: 40 (20 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.35<br>Base Damage: 4 (2 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 40%<br>Armor: 10 (5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 |Vex|Health: 20 (10 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Base Damage: 4 (2 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img><br>Armor: 3 (1.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 1 (0.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 
+#### Absorption
+
+Level 1 Powerful Mobs (except vexes) can spawn with the Absorption effect permanently. The chances are shown in the table below.
+
+|Level|Chance|
+|-|-|
+|No absorption|80% chance|
+|I|20% chance|
+
 ---
 
 ### Level 2
@@ -144,6 +155,16 @@ Below is a table of every level 2 Powerful Mob and what their attributes are.
 |Evoker|Health: 60 (30 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.35<br>Base Damage: 6 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 50%<br>Armor: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 |Vindicator|Health: 40 (20 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Movement Speed: 0.35<br>Base Damage: 6 (3 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Knockback Resistance: 50%<br>Armor: 12 (6 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
 |Vex|Health: 30 (15 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img>)<br>Base Damage: 5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/heart_icon_hd.png" width=12px></img><br>Armor: 5 (2.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)<br>Armor Toughness: 3 (1.5 <img src="https://github.com/palettemc/combat-expansion/blob/main/wiki-images/armor_icon_hd.png" width=12px></img>)|
+
+#### Absorption
+
+Level 2 Powerful Mobs (except vexes) can spawn with the Absorption effect permanently. The chances are shown in the table below.
+
+|Level|Chance|
+|-|-|
+|No absorption|60% chance|
+|I|20% chance|
+|II|20% chance|
 
 ---
 
@@ -204,6 +225,17 @@ Level 3 Powerful Mobs (except vexes) can get any one of the following status eff
 |Strength|I|20% chance|
 |Fire Resistance|N/A|20% chance|
 
+#### Absorption
+
+Level 3 Powerful Mobs (except vexes) can spawn with the Absorption effect permanently. The chances are shown in the table below.
+
+|Level|Chance|
+|-|-|
+|No absorption|40%|
+|I|20% chance|
+|II|20% chance|
+|III|20% chance|
+
 ---
 
 ### Level 4
@@ -258,6 +290,17 @@ Level 4 Powerful Mobs (except vexes) can get any one of the following status eff
 |Fire Resistance|N/A|20% chance|
 |Resistance|II|10% chance|
 |Strength|II|10% chance|
+
+#### Absorption
+
+Level 4 Powerful Mobs (except vexes) can spawn with the Absorption effect permanently. The chances are shown in the table below.
+
+|Level|Chance|
+|-|-|
+|No absorption|60%|
+|II|20% chance|
+|III|20% chance|
+|IV|20% chance|
 
 ---
 
@@ -319,6 +362,17 @@ Level 5 Powerful Mobs (except vexes) can get any one of the following status eff
 |Strength|II|10% chance|
 |Resistance|III|5% chance|
 |Strength|III|3% chance|
+
+#### Absorption
+
+Level 5 Powerful Mobs (except vexes) can spawn with the Absorption effect permanently. The chances are shown in the table below.
+
+|Level|Chance|
+|-|-|
+|No absorption|40%|
+|III|20% chance|
+|IV|20% chance|
+|V|20% chance|
 
 ---
 
