@@ -34,4 +34,4 @@ The **Double Jump** enchantment can be found as a book in Ominous Trial Chamber 
 
 ## Usage
 
-When a user is wearing boots enchanted with **Double Jump**, they can press their sneak key while in the air to jump a second time. By default, this will be the Left Shift key.
+When a user is wearing boots enchanted with **Double Jump**, they can press their sneak key while in the air to jump a second time. By default, this will be the Left Shift key. Pressing the sneak key a second time when in the air will cause the double jump to be cancelled.
