@@ -7,6 +7,8 @@ This wiki will let you know of everything mentioned above. It explains the funct
 
 If you do not have the data pack or resource pack, you can download it from the [Modrinth page](https://modrinth.com/datapack/cmbt-exp). You can download the data pack as a mod to automatically add the data pack and resource pack to your created worlds. The mod version works for Fabric, Forge, NeoForge, and Quilt.
 
+Alternatively, you can use the following links to download the [latest data pack](https://cdn.modrinth.com/data/mrwaxWkf/versions/LOzioTYe/%5BDP%5D%20Combat%20Expansion%20-%20v1.0.7%20-%20MC%201.21.6-8.zip), [resource pack](https://cdn.modrinth.com/data/mrwaxWkf/versions/LOzioTYe/%5BRP%5D%20Combat%20Expansion%20-%20v1.0.7%20-%20MC%201.21.6-8.zip), or [mod](https://cdn.modrinth.com/data/mrwaxWkf/versions/etujsmte/cmbt-exp-1.0.7.jar) directly. Note that these are for Minecraft 1.21.6 to 1.21.8.
+
 ---
 
 ## Pages
